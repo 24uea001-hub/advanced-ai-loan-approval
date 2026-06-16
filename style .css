@@ -1,0 +1,122 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #bccdd4, #a7b4e1);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(58, 47, 108, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #1c0a10;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #d9dfe3;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #d0d0db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #b0a9e2;
+}
+
+.result {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.approved {
+    color: rgb(17, 217, 17);
+}
+
+.rejected {
+    color: rgb(239, 20, 20);
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    margin-bottom: 25px;
+}
+
+h1 {
+    text-align: center;
+    color: #ceddd0;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #a8b6d6;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #000000;
+}
+
+input {
+    background: #f8fafc;
+    border: 2px solid #cbd5e1;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #acbbdb;
+    outline: none;
+    box-shadow: 0 0 10px rgba(37, 99, 235, 0.3);
+}
+
+button {
+    background: linear-gradient(90deg, #a9bce9, #a98899);
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.result {
+    background: #ecfdf5;
+    border-left: 5px solid #10b981;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.dashboard-btn {
+    margin-top: 15px;
+}
